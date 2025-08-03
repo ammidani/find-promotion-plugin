@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa" dir="auto">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+  <title data-i18n="popupTitle">نرخ‌بان</title>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="../assets/icons/icon.svg" alt="icon" class="logo">
+      <h1 data-i18n="popupHeader">محصولات رصد شده</h1>
+    </header>
+    <main>
+      <ul id="product-list" class="product-list">
+        <!-- Products will be dynamically inserted here -->
+        <li class="empty-list-message" data-i18n="emptyListMessage">هنوز محصولی برای رصد اضافه نشده است.</li>
+      </ul>
+    </main>
+    <footer>
+      <button id="add-product-btn" class="btn" data-i18n="addProductButton">افزودن محصول جدید</button>
+    </footer>
+    <div class="dev-footer">
+      <span data-i18n="developedBy"></span>
+      <a href="https://alefdalpe.ir" target="_blank">امیر دانشی پور</a>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

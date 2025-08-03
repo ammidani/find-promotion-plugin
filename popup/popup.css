@@ -1,0 +1,184 @@
+/* Import Vazirmatn font - will be added to assets/fonts later */
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../assets/fonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --primary-bg: #f8f9fa;
+  --text-color: #212529;
+  --primary-color: #007bff;
+  --primary-color-hover: #0056b3;
+  --border-color: #dee2e6;
+  --container-width: 350px;
+  --body-font: 'Vazirmatn', 'Tahoma', sans-serif;
+}
+
+body {
+  font-family: var(--body-font);
+  background-color: var(--primary-bg);
+  color: var(--text-color);
+  margin: 0;
+  font-size: 16px;
+}
+
+.container {
+  width: var(--container-width);
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.logo {
+  width: 32px;
+  height: 32px;
+}
+
+h1 {
+  font-size: 1.25rem;
+  margin: 0;
+  text-align: start;
+}
+
+main {
+  padding-block: 1rem;
+}
+
+.product-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.empty-list-message {
+  text-align: center;
+  color: #6c757d;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+}
+
+.product-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+  gap: 0.5rem;
+}
+
+.product-item:last-child {
+  border-bottom: none;
+}
+
+.product-name {
+  font-weight: 500;
+  text-align: start;
+  flex-grow: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-price {
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-inline-start: 1rem;
+  flex-shrink: 0;
+}
+
+.product-price.multi-price {
+  cursor: help;
+  border-bottom: 1px dashed var(--primary-color);
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #dc3545;
+  cursor: pointer;
+  font-size: 1.5rem;
+  line-height: 1;
+  padding: 0 0.5rem;
+  opacity: 0.7;
+}
+
+.delete-btn:hover {
+  color: #a71d2a;
+  opacity: 1;
+}
+
+.product-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.add-url-btn {
+  background: none;
+  border: 1px solid #28a745;
+  color: #28a745;
+  cursor: pointer;
+  font-size: 1.2rem;
+  line-height: 1;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 2px; /* Visual centering */
+}
+
+.add-url-btn:hover {
+  background-color: #28a745;
+  color: white;
+}
+
+.dev-footer {
+  text-align: center;
+  font-size: 0.75rem;
+  padding-top: 1rem;
+  color: #6c757d;
+}
+
+.dev-footer a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.dev-footer a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.btn {
+  width: 100%;
+  padding: 0.75rem;
+  font-family: var(--body-font);
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background-color: var(--primary-color);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.btn:hover {
+  background-color: var(--primary-color-hover);
+}

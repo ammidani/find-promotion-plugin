@@ -1,0 +1,50 @@
+/* The overlay that highlights elements on hover */
+#price-scout-highlight-overlay {
+  position: absolute;
+  background-color: rgba(0, 123, 255, 0.4); /* Blue with transparency */
+  border: 2px solid #007bff;
+  border-radius: 3px;
+  z-index: 99999998; /* Very high z-index */
+  pointer-events: none; /* Allows clicks to pass through */
+  box-sizing: border-box;
+  transition: all 100ms ease-in-out;
+}
+
+/* The instruction banner at the top of the page */
+#price-scout-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #212529;
+  color: white;
+  font-family: 'Vazirmatn', 'Tahoma', sans-serif;
+  font-size: 18px;
+  text-align: center;
+  padding: 15px;
+  z-index: 99999999; /* Highest z-index */
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+#price-scout-banner-text {
+  font-weight: 500;
+}
+
+#price-scout-banner button {
+  font-family: 'Vazirmatn', 'Tahoma', sans-serif;
+  font-size: 14px;
+  padding: 5px 15px;
+  border: 1px solid white;
+  background-color: transparent;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#price-scout-banner button:hover {
+  background-color: #343a40;
+}

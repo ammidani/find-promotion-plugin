@@ -1,0 +1,46 @@
+{
+  "extensionName": {
+    "message": "نرخ‌بان",
+    "description": "The name of the extension."
+  },
+  "extensionDescription": {
+    "message": "قیمت محصولات را رصد کرده و در صورت کاهش قیمت به شما اطلاع می‌دهد.",
+    "description": "Description of the extension."
+  },
+  "popupTitle": {
+    "message": "نرخ‌بان",
+    "description": "Popup window title"
+  },
+  "popupHeader": {
+    "message": "محصولات رصد شده",
+    "description": "Main header in the popup"
+  },
+  "emptyListMessage": {
+    "message": "هنوز محصولی برای رصد اضافه نشده است. برای شروع، روی دکمه زیر کلیک کنید.",
+    "description": "Message shown when the tracking list is empty."
+  },
+  "addProductButton": {
+    "message": "افزودن محصول جدید",
+    "description": "Label for the 'Add new product' button."
+  },
+  "notificationTitle": {
+    "message": "تخفیف!",
+    "description": "Title of the price drop notification."
+  },
+  "notificationMessage": {
+    "message": "قیمت جدید:",
+    "description": "Message shown in the notification, e.g., 'is now'."
+  },
+  "addUrlButtonTitle": {
+    "message": "افزودن فروشگاه دیگر برای این محصول",
+    "description": "Tooltip for the 'add another url' button."
+  },
+  "deleteButtonTitle": {
+    "message": "حذف این محصول",
+    "description": "Tooltip for the 'delete' button."
+  },
+  "developedBy": {
+    "message": "توسعه داده شده توسط",
+    "description": "Developed by credit text"
+  }
+}

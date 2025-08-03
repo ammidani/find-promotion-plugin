@@ -1,0 +1,46 @@
+{
+  "extensionName": {
+    "message": "Price Scout",
+    "description": "The name of the extension."
+  },
+  "extensionDescription": {
+    "message": "Tracks product prices and notifies you of price drops.",
+    "description": "Description of the extension."
+  },
+  "popupTitle": {
+    "message": "Price Scout",
+    "description": "Popup window title"
+  },
+  "popupHeader": {
+    "message": "Tracked Products",
+    "description": "Main header in the popup"
+  },
+  "emptyListMessage": {
+    "message": "No products are being tracked yet. Click the button below to start.",
+    "description": "Message shown when the tracking list is empty."
+  },
+  "addProductButton": {
+    "message": "Add New Product",
+    "description": "Label for the 'Add new product' button."
+  },
+  "notificationTitle": {
+    "message": "Price Drop!",
+    "description": "Title of the price drop notification."
+  },
+  "notificationMessage": {
+    "message": "is now",
+    "description": "Message shown in the notification, e.g., 'is now'."
+  },
+  "addUrlButtonTitle": {
+    "message": "Add another store for this product",
+    "description": "Tooltip for the 'add another url' button."
+  },
+  "deleteButtonTitle": {
+    "message": "Delete this product",
+    "description": "Tooltip for the 'delete' button."
+  },
+  "developedBy": {
+    "message": "Developed by",
+    "description": "Developed by credit text"
+  }
+}
