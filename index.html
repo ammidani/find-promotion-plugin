@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدیریت تسک</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <h1>مدیریت تسک‌ها</h1>
+
+        <!-- Add Task Form -->
+        <form id="addTaskForm">
+            <h2>افزودن تسک جدید</h2>
+            <div class="form-group">
+                <label for="title">عنوان تسک:</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+            <div class="form-group">
+                <label for="description">توضیحات:</label>
+                <textarea id="description" name="description"></textarea>
+            </div>
+            <div class="form-group">
+                <label for="due_date">زمان سررسید:</label>
+                <input type="datetime-local" id="due_date" name="due_date" required>
+            </div>
+            <!-- For now, we'll skip user assignment to keep it simple -->
+            <button type="submit">افزودن تسک</button>
+        </form>
+
+        <hr>
+
+        <!-- Task List -->
+        <div id="taskList">
+            <h2>لیست تسک‌ها</h2>
+            <!-- Tasks will be loaded here dynamically -->
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
